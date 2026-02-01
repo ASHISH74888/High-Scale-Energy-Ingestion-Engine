@@ -273,7 +273,7 @@ curl --location 'http://localhost:5000/v1/telemetry/' \
 
 ---
 
-## 🚀 Performance Characteristics
+##  Performance Characteristics
 
 - ✅ Time-bounded (24h) index-backed queries
 - ✅ Database-level aggregation (SUM, AVG)
