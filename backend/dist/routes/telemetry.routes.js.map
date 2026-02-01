@@ -1,0 +1,1 @@
+{"version":3,"file":"telemetry.routes.js","sourceRoot":"","sources":["../../src/routes/telemetry.routes.ts"],"names":[],"mappings":"AAAA,iCAAiC;AACjC,OAAO,EAAE,MAAM,EAAE,MAAM,SAAS,CAAC;AACjC,OAAO,kBAAkB,MAAM,wCAAwC,CAAC;AAExE,MAAM,MAAM,GAAG,MAAM,EAAE,CAAC;AAExB,MAAM,CAAC,IAAI,CAAC,GAAG,EAAE,kBAAkB,CAAC,CAAC;AAErC,eAAe,MAAM,CAAC"}
